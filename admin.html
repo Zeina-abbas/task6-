@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assert/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <header>
+        <nav class="navBar d-flex justify-content-between align-items-center">
+            <h1>MY Store</h1>
+            <a href="./index.html">HOME</a>
+        </nav>
+    </header>
+    <div class="hero">
+        <form action="">
+            <h2>add products section :</h2>
+            <label for="">product name :</label>
+            <input id="productName" type="text" required>
+            <label for="">product price :</label>
+            <input id="productPrice" type="number" required>
+            <label for="">category :</label>
+            <select id="category" required>
+                <option value="clothes">clothes</option>
+                <option value="electronics">electronics</option>
+            </select>
+            <label for="">product image url :</label>
+            <input id="imgUrl" type="text" required>
+            <button id="addProduct">Add</button>
+        </form>
+
+        <table cellPadding="5">
+            <thead>
+                <tr>
+                    <th>name</th>
+                    <th>price</th>
+                    <th id="caregory">category</th>
+                    <th>proseduers</th>
+                </tr>
+            </thead>
+            <tbody class="displayProduct"></tbody>
+        </table>
+
+    </div>
+</body>
+<script src="./assert/js/admin.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>

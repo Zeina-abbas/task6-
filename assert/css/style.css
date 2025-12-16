@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    header {
+        .navBar {
+            background-color: #2671fd;
+            padding: 4px 8px;
+            color: #dbdbdb;
+            h1 {
+                font-size: 30px;
+                margin: 0;
+            }
+            a {
+                text-decoration: none;
+                color: #dbdbdb;
+                &:hover {
+                    color: #fff;
+                }
+            }
+        }
+    }
+    .hero{
+        margin: 20px 10px;
+
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+
+
+            .submit,#addProduct{
+                border: none;
+                background-color: #2671fd;
+                color: #dbdbdb;
+                border-radius: 3px;
+                &:hover{
+                    color: #fff;
+                }
+            }
+        }
+        table{
+            display: flex;
+            flex-direction: column;
+            thead{
+                tr{
+                    display: flex;
+                    justify-content: space-between;
+                    #caregory{
+                        margin-right: 28px;
+                    }
+                }
+            }
+            tbody{
+                tr{
+                    display: flex;
+                    justify-content: space-between;
+                    margin-top: 5px;
+                }
+                button{
+                    border: none;
+                    background-color: #2671fd;
+                    color: #dbdbdb;
+                    border-radius: 3px;
+                    padding: 0 3px;
+                    &:hover{
+                        color: #fff;
+                    }
+                }
+            }
+        }
+    }
+}
+
+#slider {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+
+    .cart {
+        width: 200px;
+        background-color: #fff;
+        border-radius: 12px;
+        padding: 10px 20px;
+        margin: 20px 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        img {
+            width: 120px;
+        }
+
+        h3 {
+            font-weight: 400;
+        }
+
+    }
+}
+
+.btns {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    #next , #prev{
+        /* width: 100px; */
+        height: 100%;
+        border: none;        
+        background-color:#2671fd ;
+        border-radius: 50%;
+        padding: 5px;
+        &:hover{
+            background-color: #4d86ee;
+        }
+    }
+}
